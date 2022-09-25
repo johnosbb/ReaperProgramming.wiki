@@ -1,0 +1,3 @@
+# Midi to Audio
+
+- [Converting Midi to Audio](https://www.google.com/search?q=reaper+render+midi+to+auio+track&sxsrf=ALiCzsZLr4lLvYW2QTvKmJeJybJjT4799Q%3A1664130235397&ei=u5wwY9jvF9Kp8gL6vZqoDA&ved=0ahUKEwiYuamcyLD6AhXSlFwKHfqeBsUQ4dUDCA4&uact=5&oq=reaper+render+midi+to+auio+track&gs_lcp=Cgdnd3Mtd2l6EAMyBQgAEKIEMgUIABCiBDoKCAAQRxDWBBCwA0oECEEYAEoECEYYAFCrCFjwEWCIE2gBcAF4AIABYYgB7AOSAQE3mAEAoAEByAEIwAEB&sclient=gws-wiz#kpvalbx=_xZwwY-HKFIGNgQbYmbWIBQ_30)
