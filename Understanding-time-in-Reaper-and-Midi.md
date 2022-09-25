@@ -35,11 +35,13 @@ The start and end ppq for both tracks are identical because the position in ppq 
 
 ```txt
 Tempo: 120.0 bpm, Time Signature: 4/4 Ticks Per Minute: 115200.0 Ticks Per Micro Second: 1.92
-1 Start: 0.0 End: 960.0 projectTimeStart: 0.0 projectTimeEnd: 0.5 projectTimeQNStart: 0.0 projectTimeQNEnd: 1.0 duration: 960.0
-2 Start: 960.0 End: 1920.0 projectTimeStart: 0.5 projectTimeEnd: 1.0 projectTimeQNStart: 1.0 projectTimeQNEnd: 2.0 duration: 960.0
-3 Start: 1920.0 End: 2880.0 projectTimeStart: 1.0 projectTimeEnd: 1.5 projectTimeQNStart: 2.0 projectTimeQNEnd: 3.0 duration: 960.0
-4 Start: 2880.0 End: 3840.0 projectTimeStart: 1.5 projectTimeEnd: 2.0 projectTimeQNStart: 3.0 projectTimeQNEnd: 4.0 duration: 960.0
+1 Start: 0.0 End: 960.0 projectTimeStart: 0.0 projectTimeEnd: 0.5 projectTimeQNStart: 0.0 projectTimeQNEnd: 1.0 Measure Start PPQ: 0.0 Measure End PPQ: 3840.0 duration: 960.0
+2 Start: 960.0 End: 1920.0 projectTimeStart: 0.5 projectTimeEnd: 1.0 projectTimeQNStart: 1.0 projectTimeQNEnd: 2.0 Measure Start PPQ: 0.0 Measure End PPQ: 3840.0 duration: 960.0
+3 Start: 1920.0 End: 2880.0 projectTimeStart: 1.0 projectTimeEnd: 1.5 projectTimeQNStart: 2.0 projectTimeQNEnd: 3.0 Measure Start PPQ: 0.0 Measure End PPQ: 3840.0 duration: 960.0
+4 Start: 2880.0 End: 3840.0 projectTimeStart: 1.5 projectTimeEnd: 2.0 projectTimeQNStart: 3.0 projectTimeQNEnd: 4.0 Measure Start PPQ: 0.0 Measure End PPQ: 3840.0 duration: 960.0
 ```
+
+However, the project time has shifted
 
 ```txt
 Tempo: 120.0 bpm, Time Signature: 4/4 Ticks Per Minute: 115200.0 Ticks Per Micro Second: 1.92
