@@ -45,10 +45,11 @@ However, the project time has shifted
 
 ```txt
 Tempo: 120.0 bpm, Time Signature: 4/4 Ticks Per Minute: 115200.0 Ticks Per Micro Second: 1.92
-1 Start: 0.0 End: 960.0 projectTimeStart: 0.14 projectTimeEnd: 0.64 projectTimeQNStart: 0.28 projectTimeQNEnd: 1.28 Measure Start PPQ: -272.78 Measure End PPQ: 3567.21 duration: 960.0
-2 Start: 960.0 End: 1920.0 projectTimeStart: 0.64 projectTimeEnd: 1.14 projectTimeQNStart: 1.28 projectTimeQNEnd: 2.28 Measure Start PPQ: -272.78 Measure End PPQ: 3567.21 duration: 960.0
-3 Start: 1920.0 End: 2880.0 projectTimeStart: 1.14 projectTimeEnd: 1.64 projectTimeQNStart: 2.28 projectTimeQNEnd: 3.28 Measure Start PPQ: -272.78 Measure End PPQ: 3567.21 duration: 960.0
-4 Start: 2880.0 End: 3840.0 projectTimeStart: 1.64 projectTimeEnd: 2.14 projectTimeQNStart: 3.28 projectTimeQNEnd: 4.28 Measure Start PPQ: -272.78 Measure End PPQ: 7407.21 duration: 960.0
+1 Start: 0.0 End: 960.0 projectTimeStart: 0.12 projectTimeEnd: 0.62 projectTimeQNStart: 0.24 projectTimeQNEnd: 1.24 Measure Start PPQ: -237.29 Measure End PPQ: 3602.7 duration: 960.0
+2 Start: 960.0 End: 1920.0 projectTimeStart: 0.62 projectTimeEnd: 1.12 projectTimeQNStart: 1.24 projectTimeQNEnd: 2.24 Measure Start PPQ: -237.29 Measure End PPQ: 3602.7 duration: 960.0
+3 Start: 1920.0 End: 2880.0 projectTimeStart: 1.12 projectTimeEnd: 1.62 projectTimeQNStart: 2.24 projectTimeQNEnd: 3.24 Measure Start PPQ: -237.29 Measure End PPQ: 3602.7 duration: 960.0
+4 Start: 2880.0 End: 3840.0 projectTimeStart: 1.62 projectTimeEnd: 2.12 projectTimeQNStart: 3.24 projectTimeQNEnd: 4.24 Measure Start PPQ: -237.29 Measure End PPQ: 7442.7 duration: 960.0
+5 Start: 3840.0 End: 4800.0 projectTimeStart: 2.12 projectTimeEnd: 2.62 projectTimeQNStart: 4.24 projectTimeQNEnd: 5.24 Measure Start PPQ: 3602.7 Measure End PPQ: 7442.7 duration: 960.0
 ```
 
 If we shift the notes in the second track forward by 1/16th note we get the following
