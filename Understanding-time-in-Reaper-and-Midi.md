@@ -30,7 +30,7 @@ The abbreviation PPQ always references a quarter note regardless of time signatu
 ![image](https://user-images.githubusercontent.com/12407183/192115372-6047bd50-0052-466d-89c4-b1f1631ea2bb.png)
 *Image showing four quarter notes.*
 
-The second track is a duplicate of the first but shifted forward in time
+The second track is a duplicate of the first but the take is shifted forward in the project time scale
 The start and end ppq for both tracks are identical because the position in ppq are relative to the start of the take:
 
 ```txt
@@ -51,17 +51,16 @@ Tempo: 120.0 bpm, Time Signature: 4/4 Ticks Per Minute: 115200.0 Ticks Per Micro
 4 Start: 2880.0 End: 3840.0 projectTimeStart: 1.62 projectTimeEnd: 2.12 projectTimeQNStart: 3.24 projectTimeQNEnd: 4.24 Measure Start PPQ: -237.29 Measure End PPQ: 7442.7 duration: 960.0
 ```
 
-If we shift the notes in the second track forward by 1/16th note we get the following
+If we shift the notes in the second track forward by 1/16th note and keep the take referenced to the start of the project we get the following
 
 ![image](https://user-images.githubusercontent.com/12407183/192115710-7eadc62f-29d2-4bbd-9bb6-816982d4e199.png)
 
 ```txt
-Number of notes: 4 
 Tempo: 120.0 bpm, Time Signature: 4/4 Ticks Per Minute: 115200.0 Ticks Per Micro Second: 1.92
-1 Start: 240.0 End: 1200.0 projectTimeStart: 0.125 projectTimeEnd: 0.625 projectTimeQNStart: 0.25 projectTimeQNEnd: 1.25 duration: 960.0
-2 Start: 1200.0 End: 2160.0 projectTimeStart: 0.625 projectTimeEnd: 1.125 projectTimeQNStart: 1.25 projectTimeQNEnd: 2.25 duration: 960.0
-3 Start: 2160.0 End: 3120.0 projectTimeStart: 1.125 projectTimeEnd: 1.625 projectTimeQNStart: 2.25 projectTimeQNEnd: 3.25 duration: 960.0
-4 Start: 3120.0 End: 4080.0 projectTimeStart: 1.625 projectTimeEnd: 2.125 projectTimeQNStart: 3.25 projectTimeQNEnd: 4.25 duration: 960.0
+1 Start: 240.0 End: 1200.0 projectTimeStart: 0.12 projectTimeEnd: 0.62 projectTimeQNStart: 0.25 projectTimeQNEnd: 1.25 Measure Start PPQ: 0.0 Measure End PPQ: 3840.0 duration: 960.0
+2 Start: 1200.0 End: 2160.0 projectTimeStart: 0.62 projectTimeEnd: 1.12 projectTimeQNStart: 1.25 projectTimeQNEnd: 2.25 Measure Start PPQ: 0.0 Measure End PPQ: 3840.0 duration: 960.0
+3 Start: 2160.0 End: 3120.0 projectTimeStart: 1.12 projectTimeEnd: 1.62 projectTimeQNStart: 2.25 projectTimeQNEnd: 3.25 Measure Start PPQ: 0.0 Measure End PPQ: 3840.0 duration: 960.0
+4 Start: 3120.0 End: 4080.0 projectTimeStart: 1.62 projectTimeEnd: 2.12 projectTimeQNStart: 3.25 projectTimeQNEnd: 4.25 Measure Start PPQ: 0.0 Measure End PPQ: 7680.0 duration: 960.0
 ```
 Now we can compare tracks again in the notes view in reaper
 
