@@ -49,7 +49,6 @@ Tempo: 120.0 bpm, Time Signature: 4/4 Ticks Per Minute: 115200.0 Ticks Per Micro
 2 Start: 960.0 End: 1920.0 projectTimeStart: 0.62 projectTimeEnd: 1.12 projectTimeQNStart: 1.24 projectTimeQNEnd: 2.24 Measure Start PPQ: -237.29 Measure End PPQ: 3602.7 duration: 960.0
 3 Start: 1920.0 End: 2880.0 projectTimeStart: 1.12 projectTimeEnd: 1.62 projectTimeQNStart: 2.24 projectTimeQNEnd: 3.24 Measure Start PPQ: -237.29 Measure End PPQ: 3602.7 duration: 960.0
 4 Start: 2880.0 End: 3840.0 projectTimeStart: 1.62 projectTimeEnd: 2.12 projectTimeQNStart: 3.24 projectTimeQNEnd: 4.24 Measure Start PPQ: -237.29 Measure End PPQ: 7442.7 duration: 960.0
-5 Start: 3840.0 End: 4800.0 projectTimeStart: 2.12 projectTimeEnd: 2.62 projectTimeQNStart: 4.24 projectTimeQNEnd: 5.24 Measure Start PPQ: 3602.7 Measure End PPQ: 7442.7 duration: 960.0
 ```
 
 If we shift the notes in the second track forward by 1/16th note we get the following
