@@ -24,6 +24,9 @@ The abbreviation PPQ always references a quarter note regardless of time signatu
 
 ## Example in Reaper
 
+
+### Four Quarter Notes
+
 ![image](https://user-images.githubusercontent.com/12407183/192115372-6047bd50-0052-466d-89c4-b1f1631ea2bb.png)
 *Image showing four quarter notes.*
 
@@ -56,4 +59,22 @@ Now we can compare tracks again in the notes view in reaper
 ![image](https://user-images.githubusercontent.com/12407183/192115636-01b23cc5-ee46-4318-93b2-5d2f76f980bc.png)
 
 ![image](https://user-images.githubusercontent.com/12407183/192115708-c2f26777-203f-4dfc-ac28-8e6540a5d86e.png)
+
+### Two Measures of Four Quarter Notes
+
+![image](https://user-images.githubusercontent.com/12407183/192137337-5ba3eebb-bde5-4882-a23a-00da9f2c87e4.png)
+
+```txt
+Number of notes: 8 
+Tempo: 120.0 bpm, Time Signature: 4/4 Ticks Per Minute: 115200.0 Ticks Per Micro Second: 1.92
+1 Start: 0.0 End: 960.0 projectTimeStart: 0.0 projectTimeEnd: 0.5 projectTimeQNStart: 0.0 projectTimeQNEnd: 1.0 Measure Start PPQ: 0.0 Measure End PPQ: 3840.0 duration: 960.0
+2 Start: 960.0 End: 1920.0 projectTimeStart: 0.5 projectTimeEnd: 1.0 projectTimeQNStart: 1.0 projectTimeQNEnd: 2.0 Measure Start PPQ: 0.0 Measure End PPQ: 3840.0 duration: 960.0
+3 Start: 1920.0 End: 2880.0 projectTimeStart: 1.0 projectTimeEnd: 1.5 projectTimeQNStart: 2.0 projectTimeQNEnd: 3.0 Measure Start PPQ: 0.0 Measure End PPQ: 3840.0 duration: 960.0
+4 Start: 2880.0 End: 3840.0 projectTimeStart: 1.5 projectTimeEnd: 2.0 projectTimeQNStart: 3.0 projectTimeQNEnd: 4.0 Measure Start PPQ: 0.0 Measure End PPQ: 3840.0 duration: 960.0
+5 Start: 3840.0 End: 4800.0 projectTimeStart: 2.0 projectTimeEnd: 2.5 projectTimeQNStart: 4.0 projectTimeQNEnd: 5.0 Measure Start PPQ: 3840.0 Measure End PPQ: 7680.0 duration: 960.0
+6 Start: 4800.0 End: 5760.0 projectTimeStart: 2.5 projectTimeEnd: 3.0 projectTimeQNStart: 5.0 projectTimeQNEnd: 6.0 Measure Start PPQ: 3840.0 Measure End PPQ: 7680.0 duration: 960.0
+7 Start: 5760.0 End: 6720.0 projectTimeStart: 3.0 projectTimeEnd: 3.5 projectTimeQNStart: 6.0 projectTimeQNEnd: 7.0 Measure Start PPQ: 3840.0 Measure End PPQ: 7680.0 duration: 960.0
+8 Start: 6720.0 End: 7680.0 projectTimeStart: 3.5 projectTimeEnd: 4.0 projectTimeQNStart: 7.0 projectTimeQNEnd: 8.0 Measure Start PPQ: 3840.0 Measure End PPQ: 7680.0 duration: 960.0
+
+```
 
