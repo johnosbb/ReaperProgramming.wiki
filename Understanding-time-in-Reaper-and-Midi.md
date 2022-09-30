@@ -1,10 +1,10 @@
 # Time and Note Position in Reaper
 
-- The returned PPQ values are always referring to the take. The take itself is an object in the item (container). And to make it even more complex, the take can have an offset in regards to the item. In case you want to compare a note position with the cursor position, you indeed have to convert values back and forth with reaper.MIDI_GetProjTimeFromPPQPos() and MIDI_GetPPQPosFromProjTime().
+- The basic unit of measure in Reaper is the PPQ (Pulse Per Quarter Note). The default value for PPQ in reaper is 960, but this value can be adjusted in the preferences. The PPQ values returned by many of the Reaper functions always refer to the start of the take. The take itself is an object in the media item (container). And to make it even more complex, the take can have an offset in regards to the item. The reaper cursor uses project time which is the time (in micro seconds) associated with the cursor's position on the track. If you want to compare a note position (PPQ) with the cursor position, you have to convert values back and forth with reaper.MIDI_GetProjTimeFromPPQPos() and MIDI_GetPPQPosFromProjTime().
 
 ## Useful Discussion Links
 
-- [Is PPQ relative to start of project, or start of take?](https://forum.cockos.com/archive/index.php/t-260079.html)
+- [Is PPQ relative to the start of the project or the start of a take?](https://forum.cockos.com/archive/index.php/t-260079.html)
 - [Calculate absolute time from ppq](https://www.midi.org/forum/4452-calculate-absolute-time-from-ppq-and-ticks)
 - [Converting ticks to playback seconds](https://askcodes.net/questions/converting-midi-ticks-to-actual-playback-seconds)
 - [Timing in Midi Files](https://sites.uci.edu/camp2014/2014/05/19/timing-in-midi-files/)
@@ -14,13 +14,18 @@
 
 
 
-The abbreviation PPQ always references a quarter note regardless of time signature. The abbreviation BPM references the time signature. In most discussions about music a beat is related to the denominator of a time signature. e.g. 1 beat on 4/4 time line is a 1/4 note while 1 beat on a 6/8 time line is a dotted 1/8th note.
+The abbreviation PPQ always references a quarter note regardless of the time signature. The abbreviation BPM references the time signature. In most discussions about music, a beat is related to the denominator of a time signature. e.g. 1 beat on 4/4 timeline is a 1/4 note while 1 beat on a 6/8 time line is a dotted 1/8th note.
 
 ## Calculating ticks per minute
 - BPM x PPQ = ticks/minute 
 - (quarter notes per minute) x (ticks per quarter note) = ticks per minute (where quarter notes per minute is usuually BPM and ticks per quarter note is PPQ)
 - ticks/microsecond = ticks per minute/60,000
 
+With the default PPQ value of 960 we can determine the length in PPQ of other note values:
+
+| Note | Value in PPQ |
+|------|--------------|
+| 1/4  | 960          |
 
 ## Example in Reaper
 
