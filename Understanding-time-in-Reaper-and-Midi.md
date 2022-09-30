@@ -25,7 +25,14 @@ With the default PPQ value of 960 we can determine the length in PPQ of other no
 
 | Note | Value in PPQ |
 |------|--------------|
-| 1/4  | 960          |
+| Whole Note | 3840       |
+| 1/2 Note | 1920         |
+| 1/4 Note | 960          |
+| 1/8 Note   |  480       |
+| 1/16 Note  |  240       |
+| 1/32 Note  |  120       |
+| 1/64 Note  |  60        |
+| 1/128 Note  |  30        |
 
 ## Example in Reaper
 
