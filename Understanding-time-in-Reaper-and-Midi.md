@@ -22,6 +22,9 @@ The abbreviation PPQ always references a quarter note regardless of the time sig
 - Ticks Per Second = BPM x PPQ/ 60
 - ticks/microsecond = ticks per minute/60,000
 
+![image](https://user-images.githubusercontent.com/12407183/193450493-ec31032b-35a3-410c-9aa0-31d0eb442337.png)
+
+
 With the default PPQ value of 960 we can determine the length in PPQ of other note values:
 
 | Note | Value in PPQ |
