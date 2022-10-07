@@ -72,6 +72,10 @@ If we shift the notes in the second track forward by 1/16th note and keep the ta
 
 ![image](https://user-images.githubusercontent.com/12407183/192115710-7eadc62f-29d2-4bbd-9bb6-816982d4e199.png)
 
+If we changed the tempo to 60 BPM we would get the following:
+
+![timescales_60](https://user-images.githubusercontent.com/12407183/194516704-df2a0968-0922-4edc-9d6b-d74c9f6ea9e8.png)
+
 ```txt
 Tempo: 120.0 bpm, Time Signature: 4/4 Ticks Per Minute: 115200.0 Ticks Per Micro Second: 1.92
 1 Start: 240.0 End: 1200.0 projectTimeStart: 0.12 projectTimeEnd: 0.62 projectTimeQNStart: 0.25 projectTimeQNEnd: 1.25 Measure Start PPQ: 0.0 Measure End PPQ: 3840.0 duration: 960.0
