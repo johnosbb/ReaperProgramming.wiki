@@ -25,6 +25,9 @@ The abbreviation PPQ always references a quarter note regardless of the time sig
 
 ![timescales_120](https://user-images.githubusercontent.com/12407183/194516426-51a70b1b-fe76-4067-986f-ab978e43f78b.png)
 
+If we changed the tempo to 60 BPM we would get the following:
+
+![timescales_60](https://user-images.githubusercontent.com/12407183/194516704-df2a0968-0922-4edc-9d6b-d74c9f6ea9e8.png)
 
 With the default PPQ value of 960 we can determine the length in PPQ of other note values:
 
@@ -72,9 +75,7 @@ If we shift the notes in the second track forward by 1/16th note and keep the ta
 
 ![image](https://user-images.githubusercontent.com/12407183/192115710-7eadc62f-29d2-4bbd-9bb6-816982d4e199.png)
 
-If we changed the tempo to 60 BPM we would get the following:
 
-![timescales_60](https://user-images.githubusercontent.com/12407183/194516704-df2a0968-0922-4edc-9d6b-d74c9f6ea9e8.png)
 
 ```txt
 Tempo: 120.0 bpm, Time Signature: 4/4 Ticks Per Minute: 115200.0 Ticks Per Micro Second: 1.92
