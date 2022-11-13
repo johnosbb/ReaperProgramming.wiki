@@ -23,6 +23,10 @@ The abbreviation PPQ always references a quarter note regardless of the time sig
 - ticks/microsecond = ticks per minute/60,000
 
 
+## Calculating PPQ from QN
+
+Notes PPQ = Note QN Position * PPQ Reference for the take, for example, 0 * 960, or .5 * 960. Note: The actual PPQ of a note may be at an offset from the start of the track and this can vary in a track that has been edited or has had notes moved.
+
 ![timescales_120](https://user-images.githubusercontent.com/12407183/194516426-51a70b1b-fe76-4067-986f-ab978e43f78b.png)
 
 If we changed the tempo to 60 BPM we would get the following:
