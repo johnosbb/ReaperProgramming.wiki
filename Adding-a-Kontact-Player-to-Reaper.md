@@ -9,7 +9,8 @@ In project settings go to the advanced tab and select: Allow feedback in routing
 
 Right click on the kontakt track and select: Build 16 channels of routing to this track.
 
-![image](https://user-images.githubusercontent.com/12407183/204085505-ea141b6e-ea8b-4023-bcac-b873a5c6a5ab.png)
+![image](https://user-images.githubusercontent.com/12407183/204086769-a784eafc-b1d7-43de-b507-1164ac0583b9.png)
+
 
 
 This will give us 16 channels which will have midi routing to the parent kontakt track.
