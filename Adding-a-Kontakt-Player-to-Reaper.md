@@ -59,7 +59,9 @@ We can now drag from the "Route" icon on the master to the first instrument trac
 
 Repeat this for the second track, dragging again from the Master to the instrument track, but this time select
 
-![image](https://user-images.githubusercontent.com/12407183/204104597-89ecd0c6-82e4-4e2c-8874-c6944d2b7574.png)
+![image](https://user-images.githubusercontent.com/12407183/204104741-75de162e-b3a8-4fd4-bee0-b0c6cef52e3e.png)
+
+
 
 
 
