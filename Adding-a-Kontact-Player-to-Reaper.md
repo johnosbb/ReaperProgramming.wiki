@@ -22,7 +22,7 @@ It might be advisable to change the track layout so that the routing button is s
 
 After adding the tracks we will notice that the master send is unchecked for each of the 16 tracks.
 
-![image](https://user-images.githubusercontent.com/12407183/204085592-f303ec96-a953-49c4-b342-6f2b802cf37b.png)
+![image](https://user-images.githubusercontent.com/12407183/204087143-53a02b79-6b9c-4c1a-b8c5-bb5a7ef3390b.png)
 
 We need to check this and enable it for each track.
 
