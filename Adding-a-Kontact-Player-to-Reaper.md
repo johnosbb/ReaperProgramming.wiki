@@ -16,7 +16,7 @@ Right click on the kontakt track and select: Build 16 channels of routing to thi
 
 This will give us 16 channels which will have midi routing to the parent kontakt track.
 
-It might be advisable to change the track layout so that the routing button is shown. This can be done with the options menu by selecting Track Layout as shown below.
+It might be advisable to change the track layout so that the routing button is shown. This can be done with the options menu by selecting Track Layout as shown below. (i like the B option)
 
 ![image](https://user-images.githubusercontent.com/12407183/204087046-ea28b862-95e3-42f7-94ff-b0c14b2a36dc.png)
 
