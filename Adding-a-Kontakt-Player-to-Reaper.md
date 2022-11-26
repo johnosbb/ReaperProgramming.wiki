@@ -66,6 +66,9 @@ Continue this process for the other instruments
 ![image](https://user-images.githubusercontent.com/12407183/204105051-784ac740-79b1-484d-827b-d16c6a926161.png)
 
 
+We can also edit the routing for an individual instrument directly by select the appropriate send and receives
+
+![image](https://user-images.githubusercontent.com/12407183/204105924-a4839a50-f1b6-4f07-a1f8-4905a3645a6d.png)
 
 
 
