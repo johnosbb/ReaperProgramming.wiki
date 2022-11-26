@@ -5,7 +5,8 @@ Add an instance of the kontakt player to a new track.
 
 In project settings go to the advanced tab and select: Allow feedback in routing. This will allow us to send and receive signals to that track.
 
-![image](https://user-images.githubusercontent.com/12407183/204085429-17c5da7a-6d0a-4fe0-87b0-6a40c9cfc3d0.png)
+![image](https://user-images.githubusercontent.com/12407183/204086797-8a611fb1-6a69-46c8-b383-1dcbeb135f90.png)
+
 
 Right click on the kontakt track and select: Build 16 channels of routing to this track.
 
