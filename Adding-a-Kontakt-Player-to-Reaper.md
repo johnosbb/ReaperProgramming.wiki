@@ -57,9 +57,15 @@ We can now drag from the "Route" icon on the master to the first instrument trac
 
 ![image](https://user-images.githubusercontent.com/12407183/204104539-5712a2b4-0203-409a-8836-63eb63c62395.png)
 
-Repeat this for the second track, dragging again from the Master to the instrument track, but this time select
+Repeat this for the second track, dragging again from the Master to the instrument track, but this time select a new stereo source for 3/4
 
 ![image](https://user-images.githubusercontent.com/12407183/204104741-75de162e-b3a8-4fd4-bee0-b0c6cef52e3e.png)
+
+Continue this process for the other instruments
+
+![image](https://user-images.githubusercontent.com/12407183/204105051-784ac740-79b1-484d-827b-d16c6a926161.png)
+
+
 
 
 
