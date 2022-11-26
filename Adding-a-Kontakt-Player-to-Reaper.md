@@ -1,4 +1,11 @@
-# Procedure
+# Adding a Kontakt Player instance to Reaper DAW
+
+
+## Reference
+
+[Based on this youtube video](https://www.youtube.com/watch?v=DRifz2r92QE)
+
+## Procedure
 
 Add an instance of the kontakt player to a new track.
 
