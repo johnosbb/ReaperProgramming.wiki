@@ -1,0 +1,34 @@
+# Procedure
+
+Add an instance of the kontakt player to a new track.
+
+
+In project settings go to the advanced tab and select: Allow feedback in routing. This will allow us to send and receive signals to that track.
+
+![image](https://user-images.githubusercontent.com/12407183/204085429-17c5da7a-6d0a-4fe0-87b0-6a40c9cfc3d0.png)
+
+Right click on the kontakt track and select: Build 16 channels of routing to this track.
+
+![image](https://user-images.githubusercontent.com/12407183/204085505-ea141b6e-ea8b-4023-bcac-b873a5c6a5ab.png)
+
+
+This will give us 16 channels which will have midi routing to the parent kontakt track.
+
+After adding the tracks we will notice that the master send is unchecked for each of the 16 tracks.
+
+![image](https://user-images.githubusercontent.com/12407183/204085592-f303ec96-a953-49c4-b342-6f2b802cf37b.png)
+
+We need to check this and enable it for each track.
+
+We can, at this point, delete any tracks we do not require.
+
+We now begin to add instruments from the kontakt dialog.
+
+![image](https://user-images.githubusercontent.com/12407183/204085678-a2aae48a-8d4e-4531-a142-a6ad70ff02ec.png)
+
+
+
+
+
+
+
