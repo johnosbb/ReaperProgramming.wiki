@@ -40,6 +40,31 @@ We now begin to add instruments from the kontakt dialog.
 ![image](https://user-images.githubusercontent.com/12407183/204085678-a2aae48a-8d4e-4531-a142-a6ad70ff02ec.png)
 
 
+This arrangement will route the audio and midi from the individual instrument tracks through the master track. If we do not want that then we can route the output independently through their own channels.
+
+Select the Master track and disable master-send
+![image](https://user-images.githubusercontent.com/12407183/204104255-ecd06a6e-7ef2-4300-a7de-2b4135906bf1.png)
+
+In the Kontakt player select the option to display outputs
+
+![image](https://user-images.githubusercontent.com/12407183/204104295-8d9bbb58-5cec-4dba-91a8-d72965827b62.png)
+
+In the outputs section, select the batch function to "Clear output section and create one individual channel for each loaded instrument"
+
+![image](https://user-images.githubusercontent.com/12407183/204104363-da57525d-965e-4f9e-8ca0-21bf46607199.png)
+
+We can now drag from the "Route" icon on the master to the first instrument track "Combi Textural"
+
+![image](https://user-images.githubusercontent.com/12407183/204104539-5712a2b4-0203-409a-8836-63eb63c62395.png)
+
+Repeat this for the second track, dragging again from the Master to the instrument track, but this time select
+
+![image](https://user-images.githubusercontent.com/12407183/204104597-89ecd0c6-82e4-4e2c-8874-c6944d2b7574.png)
+
+
+
+
+
 
 
 
